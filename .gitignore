@@ -8,6 +8,7 @@ __pycache__/
 # Node / Frontend
 frontend/node_modules/
 frontend/dist/
+frontend/dist-cf/
 
 # Runtime / Local Index / Env
 .env

@@ -1,5 +1,7 @@
 # VeriCite
 
+**Live Demo:** [https://vericite-rag.mahirlokare.workers.dev](https://vericite-rag.mahirlokare.workers.dev) *(Cloudflare Workers + KV edge deployment)*
+
 **VeriCite: Hybrid Retrieval-Augmented Generation with Claim-Level Hallucination Verification and Automated Evaluation**
 
 VeriCite is an end-to-end, verifiable Retrieval-Augmented Generation (RAG) system designed for high-stakes domains (healthcare guidelines, regulatory compliance, credit underwriting, and engineering standards). Rather than treating RAG as an opaque "retrieve-and-pray" chatbot, VeriCite pairs **two-stage hybrid retrieval** (BM25Okapi + Dense Vectors + Reciprocal Rank Fusion + Cross-Encoder Reranking) with **post-hoc Natural Language Inference (NLI) claim verification**, **targeted re-retrieval guardrails**, and an **automated 4-mode ablation suite**.
@@ -91,6 +93,10 @@ Because `frontend/dist` is already built, running `uvicorn vericite.api:app --ho
 cp .env.example .env
 docker compose up --build
 ```
+
+### Cloudflare Workers + KV Edge Deployment
+
+The live public demo at **https://vericite-rag.mahirlokare.workers.dev** runs the full hybrid RAG, claim-level NLI verifier, corpus CRUD, and 30-query 4-mode ablation suite at the edge via `cloudflare/worker.js` and Cloudflare KV (`vericite-rag-store`), paired with a compact externalized React bundle (`frontend/vite.cf.config.ts`). For binary `.pdf` ingestion or local ONNX DeBERTa/FastEmbed/Ollama inference, run the FastAPI backend locally or via Docker Compose.
 
 ---
 
