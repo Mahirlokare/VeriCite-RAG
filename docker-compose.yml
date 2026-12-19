@@ -1,0 +1,19 @@
+services:
+  vericite:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - VERICITE_OFFLINE=${VERICITE_OFFLINE:-false}
+      - VERICITE_EMBED_BACKEND=${VERICITE_EMBED_BACKEND:-auto}
+      - VERICITE_RERANK_BACKEND=${VERICITE_RERANK_BACKEND:-auto}
+      - VERICITE_NLI_BACKEND=${VERICITE_NLI_BACKEND:-auto}
+      - VERICITE_LLM_BACKEND=${VERICITE_LLM_BACKEND:-extractive}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-llama3.2:3b}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - ./data:/app/data

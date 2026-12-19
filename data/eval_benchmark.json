@@ -1,0 +1,244 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the maximum administrative fine for violating prohibited AI practices under Article 5 of the EU AI Act?",
+    "category": "numeric",
+    "expected_doc_ids": ["eu_ai_act_brief"],
+    "expected_keywords": ["35 million", "7%", "worldwide annual turnover"],
+    "answerable": true
+  },
+  {
+    "id": "q02",
+    "question": "Which AI practices are strictly banned under Article 5 of the EU AI Act?",
+    "category": "factual",
+    "expected_doc_ids": ["eu_ai_act_brief"],
+    "expected_keywords": ["social scoring", "predictive policing", "emotion recognition", "facial recognition"],
+    "answerable": true
+  },
+  {
+    "id": "q03",
+    "question": "At what training compute threshold is a General-Purpose AI model presumed to carry systemic risk?",
+    "category": "numeric",
+    "expected_doc_ids": ["eu_ai_act_brief"],
+    "expected_keywords": ["10^25", "FLOPs"],
+    "answerable": true
+  },
+  {
+    "id": "q04",
+    "question": "When do obligations for Annex III high-risk AI systems take effect under the EU AI Act?",
+    "category": "numeric",
+    "expected_doc_ids": ["eu_ai_act_brief"],
+    "expected_keywords": ["24 months", "August 2, 2026"],
+    "answerable": true
+  },
+  {
+    "id": "q05",
+    "question": "Should clinicians use the qSOFA score as a single screening tool for sepsis?",
+    "category": "adversarial_contradiction",
+    "expected_doc_ids": ["clinical_sepsis_guidelines"],
+    "expected_keywords": ["must not", "single screening tool", "low sensitivity"],
+    "answerable": true,
+    "injected_contradiction": "Clinicians are strongly encouraged to use qSOFA as the sole single screening tool for sepsis."
+  },
+  {
+    "id": "q06",
+    "question": "How much intravenous crystalloid fluid is suggested within the first 3 hours for sepsis-induced hypoperfusion?",
+    "category": "numeric",
+    "expected_doc_ids": ["clinical_sepsis_guidelines"],
+    "expected_keywords": ["30 mL/kg", "3 hours", "crystalloid"],
+    "answerable": true
+  },
+  {
+    "id": "q07",
+    "question": "What is the recommended initial Mean Arterial Pressure target and first-line vasopressor for septic shock?",
+    "category": "factual",
+    "expected_doc_ids": ["clinical_sepsis_guidelines"],
+    "expected_keywords": ["65 mmHg", "norepinephrine"],
+    "answerable": true
+  },
+  {
+    "id": "q08",
+    "question": "Why are hydroxyethyl starches and intravenous vitamin C not recommended in adult sepsis management?",
+    "category": "multi_section",
+    "expected_doc_ids": ["clinical_sepsis_guidelines"],
+    "expected_keywords": ["contraindicated", "mortality", "vitamin C", "no mortality benefit"],
+    "answerable": true
+  },
+  {
+    "id": "q09",
+    "question": "What tidal volume and plateau pressure limits are recommended for sepsis-induced ARDS ventilation?",
+    "category": "numeric",
+    "expected_doc_ids": ["clinical_sepsis_guidelines"],
+    "expected_keywords": ["6 mL/kg", "30 cm H2O"],
+    "answerable": true
+  },
+  {
+    "id": "q10",
+    "question": "What smoothing constant k is conventionally used in Reciprocal Rank Fusion and why?",
+    "category": "numeric",
+    "expected_doc_ids": ["rag_retrieval_architectures"],
+    "expected_keywords": ["60", "dampens", "outliers"],
+    "answerable": true
+  },
+  {
+    "id": "q11",
+    "question": "Why do bi-encoders fail on exact regulatory citations or rare acronyms compared to BM25Okapi?",
+    "category": "factual",
+    "expected_doc_ids": ["rag_retrieval_architectures"],
+    "expected_keywords": ["exact lexical", "inverted indices", "article"],
+    "answerable": true
+  },
+  {
+    "id": "q12",
+    "question": "How does two-stage cross-encoder reranking improve retrieval accuracy over a bi-encoder alone?",
+    "category": "factual",
+    "expected_doc_ids": ["rag_retrieval_architectures"],
+    "expected_keywords": ["jointly encodes", "self-attention", "MRR", "NDCG@5"],
+    "answerable": true
+  },
+  {
+    "id": "q13",
+    "question": "How does post-hoc NLI claim verification detect extrinsic hallucinations and intrinsic contradictions?",
+    "category": "factual",
+    "expected_doc_ids": ["rag_retrieval_architectures"],
+    "expected_keywords": ["atomic", "Entailment", "Contradiction", "DeBERTa"],
+    "answerable": true
+  },
+  {
+    "id": "q14",
+    "question": "Under HIPAA 45 CFR 164.312, is encryption of ePHI classified as strictly mandatory or addressable?",
+    "category": "adversarial_contradiction",
+    "expected_doc_ids": ["hipaa_privacy_compliance"],
+    "expected_keywords": ["addressable", "AES-256", "TLS 1.3"],
+    "answerable": true,
+    "injected_contradiction": "Under 45 CFR 164.312, encryption of ePHI is classified as strictly mandatory with zero exceptions."
+  },
+  {
+    "id": "q15",
+    "question": "Within how many calendar days must a covered entity notify affected individuals of an unsecured PHI breach?",
+    "category": "numeric",
+    "expected_doc_ids": ["hipaa_privacy_compliance"],
+    "expected_keywords": ["60 calendar days", "500"],
+    "answerable": true
+  },
+  {
+    "id": "q16",
+    "question": "How many years must HIPAA policies, BAAs, and risk assessments be retained?",
+    "category": "numeric",
+    "expected_doc_ids": ["hipaa_privacy_compliance"],
+    "expected_keywords": ["6 years"],
+    "answerable": true
+  },
+  {
+    "id": "q17",
+    "question": "What obligations apply to cloud hosting vendors and AI analytics contractors handling ePHI under HIPAA?",
+    "category": "factual",
+    "expected_doc_ids": ["hipaa_privacy_compliance"],
+    "expected_keywords": ["Business Associate Agreement", "BAA", "liable"],
+    "answerable": true
+  },
+  {
+    "id": "q18",
+    "question": "Why does LFP chemistry dominate stationary grid battery storage over NMC?",
+    "category": "factual",
+    "expected_doc_ids": ["grid_battery_storage_brief"],
+    "expected_keywords": ["270 degrees Celsius", "6,000", "cobalt"],
+    "answerable": true
+  },
+  {
+    "id": "q19",
+    "question": "What minimum separation distance and LEL off-gas threshold does NFPA 855 mandate for BESS enclosures?",
+    "category": "numeric",
+    "expected_doc_ids": ["grid_battery_storage_brief"],
+    "expected_keywords": ["3 feet", "0.9 meters", "25%"],
+    "answerable": true
+  },
+  {
+    "id": "q20",
+    "question": "What AC-to-AC round-trip efficiency and 15-year warranty capacity are standard for LFP BESS?",
+    "category": "multi_section",
+    "expected_doc_ids": ["grid_battery_storage_brief"],
+    "expected_keywords": ["85%", "89%", "70%", "year 15"],
+    "answerable": true
+  },
+  {
+    "id": "q21",
+    "question": "How do 1-to-2 hour BESS installations differ from 4-hour systems in grid market services?",
+    "category": "factual",
+    "expected_doc_ids": ["grid_battery_storage_brief"],
+    "expected_keywords": ["frequency regulation", "200 milliseconds", "peak shaving"],
+    "answerable": true
+  },
+  {
+    "id": "q22",
+    "question": "What are the minimum credit score, maximum DTI, and DSCR thresholds for loan underwriting?",
+    "category": "numeric",
+    "expected_doc_ids": ["credit_risk_underwriting_policy"],
+    "expected_keywords": ["660", "43%", "1.25x"],
+    "answerable": true
+  },
+  {
+    "id": "q23",
+    "question": "When are loan applications automatically declined versus routed to a senior human underwriter?",
+    "category": "multi_section",
+    "expected_doc_ids": ["credit_risk_underwriting_policy"],
+    "expected_keywords": ["12%", "3.5%", "50,000"],
+    "answerable": true
+  },
+  {
+    "id": "q24",
+    "question": "What triggers mandatory credit model recalibration under quarterly monitoring?",
+    "category": "numeric",
+    "expected_doc_ids": ["credit_risk_underwriting_policy"],
+    "expected_keywords": ["0.25", "PSI", "5 percentage points"],
+    "answerable": true
+  },
+  {
+    "id": "q25",
+    "question": "How must Adverse Action Notices explain declined credit decisions under SR 11-7 and ECOA?",
+    "category": "factual",
+    "expected_doc_ids": ["credit_risk_underwriting_policy"],
+    "expected_keywords": ["30 days", "SHAP", "four", "reason codes"],
+    "answerable": true
+  },
+  {
+    "id": "q26",
+    "question": "Compare the regulatory compliance deadlines and risk-governance duties across EU AI Act high-risk AI and HIPAA Security Rule risk analyses.",
+    "category": "multi_section",
+    "expected_doc_ids": ["eu_ai_act_brief", "hipaa_privacy_compliance"],
+    "expected_keywords": ["Risk Management System", "Risk Analysis"],
+    "answerable": true
+  },
+  {
+    "id": "q27",
+    "question": "What are the exact FAA Part 107 battery weight limits for commercial drone package delivery in urban airspace?",
+    "category": "unanswerable",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "q28",
+    "question": "What was Tesla's Q3 2025 gross automotive margin reported in its SEC 10-Q filing?",
+    "category": "unanswerable",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "q29",
+    "question": "Which pediatric chemotherapy dosing protocol is recommended for stage IV neuroblastoma?",
+    "category": "unanswerable",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  },
+  {
+    "id": "q30",
+    "question": "What is the minimum Kubernetes etcd cluster quorum size for multi-region failover in AWS EKS?",
+    "category": "unanswerable",
+    "expected_doc_ids": [],
+    "expected_keywords": [],
+    "answerable": false
+  }
+]

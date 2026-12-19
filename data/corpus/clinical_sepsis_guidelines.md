@@ -1,0 +1,16 @@
+# Adult Sepsis and Septic Shock Clinical Management Guidelines (2024 Summary)
+
+## Screening and Initial Recognition
+Hospitals should maintain a performance improvement program for sepsis, including structured screening for acutely ill, high-risk patients. However, clinicians must not use the quick Sequential Organ Failure Assessment (qSOFA) score as a single screening tool for sepsis or septic shock due to its low sensitivity compared to SIRS, NEWS, or MEWS criteria. For adults with suspected sepsis, measuring blood lactate immediately is recommended as part of the initial workup.
+
+## Hour-1 Resuscitation Bundle
+Resuscitation should begin immediately upon recognition of sepsis-induced hypoperfusion. For patients with sepsis-induced hypoperfusion or septic shock, guidelines suggest administering at least 30 mL/kg of intravenous crystalloid fluid within the first 3 hours of resuscitation. Balanced crystalloids (such as Lactated Ringer's or Plasma-Lyte) are suggested over 0.9% normal saline to reduce the risk of hyperchloremic metabolic acidosis and acute kidney injury. Hydroxyethyl starches are strictly contraindicated and must not be used for intravascular volume replacement in sepsis due to increased mortality and renal replacement therapy risk.
+
+## Antimicrobial Therapy Timing
+In adults with possible septic shock or a high likelihood for sepsis, antimicrobials must be administered immediately, ideally within 1 hour of recognition. For patients with possible sepsis without shock, clinicians should perform a rapid assessment of infectious versus non-infectious causes and administer antimicrobials within 3 hours if concern for infection persists. Procalcitonin plus clinical evaluation is suggested over clinical evaluation alone to decide when to discontinue empiric antimicrobials, rather than when to initiate them.
+
+## Vasopressors and Hemodynamic Targets
+For adults with septic shock on vasopressors, the recommended initial target Mean Arterial Pressure (MAP) is 65 mmHg rather than higher MAP targets such as 80 to 85 mmHg, which increase arrhythmia risk without survival benefit. Norepinephrine is the first-line vasopressor of choice over other agents. If MAP remains inadequate on norepinephrine alone, adding vasopressin (up to 0.03 units/minute) is suggested rather than escalating norepinephrine to extreme doses, and epinephrine may be added as a third-line option. Intravenous hydrocortisone at a dose of 200 mg per day (50 mg IV every 6 hours or continuous infusion) is suggested for adults with septic shock who have an ongoing requirement for vasopressor therapy (typically norepinephrine or epinephrine >= 0.25 mcg/kg/min for at least 4 hours).
+
+## Ventilation and Adjunctive Care
+For adults with sepsis-induced Acute Respiratory Distress Syndrome (ARDS), a low tidal volume ventilation strategy of 6 mL/kg of predicted body weight is strongly recommended over high tidal volumes (>10 mL/kg), alongside maintaining plateau pressures at or below 30 cm H2O. Pharmacologic venous thromboembolism (VTE) prophylaxis with low molecular weight heparin (LMWH) is recommended over unfractionated heparin unless contraindicated. Intravenous vitamin C is not recommended for adults with sepsis or septic shock because randomized controlled trials demonstrated no mortality benefit and potential harm.

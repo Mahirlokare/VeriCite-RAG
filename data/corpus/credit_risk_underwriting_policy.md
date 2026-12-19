@@ -1,0 +1,13 @@
+# Enterprise Credit Risk Underwriting and Model Governance Policy
+
+## Borrower Eligibility and Quantitative Thresholds
+Commercial and retail loan underwriting relies on standardized quantitative gates combined with probability-of-default (PD) scoring models. For unsecured personal credit facilities, applicants must demonstrate a minimum credit bureau score of 660, a verified Debt-to-Income (DTI) ratio not exceeding 43%, and at least 24 months of continuous employment or verifiable self-employment tax history. Small and Medium Enterprise (SME) working-capital loans additionally require a minimum Debt Service Coverage Ratio (DSCR) of 1.25x based on audited trailing twelve-month EBITDA and no unresolved tax liens or bankruptcies within the preceding 7 years.
+
+## Automated Scoring, Override Limits, and Human-in-the-Loop
+Applications scoring above a predicted 12-month default probability of 12% are automatically declined, while scores below 3.5% with verified income qualify for straight-through automated approval up to 50,000 USD. Applications falling within the intermediate gray zone (3.5% to 12% PD) or requesting exposure above 50,000 USD must be routed to a senior human underwriter. Underwriters may approve policy exceptions up to a maximum DTI of 48% only when documented liquid cash reserves cover at least 6 months of total debt obligations; exceptions beyond 48% DTI are strictly prohibited without Chief Credit Officer sign-off.
+
+## Fair Lending, Adverse Action, and Explainability (SR 11-7)
+All credit scoring models—including gradient-boosted trees and neural networks—must comply with Federal Reserve SR 11-7 Model Risk Management guidance and the Equal Credit Opportunity Act (ECOA). Protected attributes (race, gender, age, marital status, national origin, and zip-code proxies) are strictly excluded from model training features and post-hoc calibration. Whenever an application is declined or offered less favorable terms, the system must generate an Adverse Action Notice within 30 days containing up to four specific, human-interpretable principal reason codes derived via monotonic SHAP or counterfactual feature attributions rather than opaque risk scores.
+
+## Ongoing Monitoring and Model Drift Triggers
+Model validation teams must evaluate production portfolios quarterly using the Population Stability Index (PSI) and Area Under the Precision-Recall Curve (PR-AUC). A PSI value exceeding 0.25 on core input features or a decline in validation Gini coefficient of more than 5 percentage points triggers mandatory model recalibration and an out-of-time backtest before continued production use.
